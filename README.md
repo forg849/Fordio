@@ -20,6 +20,6 @@ Features:
 
 - Playing tracks in random order (shuffle)
 
-The project has room for further development new features can be added.
+!!! The project has room for further development new features can be added. !!!
 
 
