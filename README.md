@@ -1,4 +1,5 @@
-Fordio Music Player. I created it as a convenient application for listening to music on a computer.
+Fordio Music Player.
+I created it as a convenient application for listening to music on a computer.
 
 
 
